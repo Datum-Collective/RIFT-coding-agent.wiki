@@ -1,0 +1,7 @@
+* [[Home]]
+* [[Install and Update]]
+* [[Task View and Full Chat]]
+* [[Modes and Features]]
+* [[Configuration]]
+* [[Troubleshooting]]
+* [[Contributing and Credits]]
